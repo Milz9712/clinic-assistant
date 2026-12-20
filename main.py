@@ -24,4 +24,5 @@ message = client.messages.create(
 for block in message.content:
     if block.type == "text":
         print(block.text)
-print(message.usage)
+print("stop_reason:", message.stop_reason)
+print(f"tokens in={message.usage.input_tokens} out={message.usage.output_tokens}")
